@@ -17,9 +17,7 @@
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
   html { scroll-behavior: smooth; }
-
   body {
     background: var(--cream);
     color: var(--ink);
@@ -27,7 +25,6 @@
     overflow-x: hidden;
   }
 
-  /* ── NOISE TEXTURE OVERLAY ── */
   body::before {
     content: '';
     position: fixed;
@@ -38,7 +35,7 @@
     opacity: .5;
   }
 
-  /* ── NAV ── */
+  /* NAV */
   nav {
     position: fixed;
     top: 0; left: 0; right: 0;
@@ -49,7 +46,6 @@
     padding: 1.2rem 3rem;
     mix-blend-mode: multiply;
   }
-
   .nav-logo {
     font-family: 'Playfair Display', serif;
     font-size: 1.1rem;
@@ -59,13 +55,7 @@
     color: var(--cream);
     text-decoration: none;
   }
-
-  .nav-links {
-    display: flex;
-    gap: 2.5rem;
-    list-style: none;
-  }
-
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
   .nav-links a {
     font-family: 'DM Mono', monospace;
     font-size: .7rem;
@@ -78,7 +68,7 @@
   }
   .nav-links a:hover { opacity: 1; }
 
-  /* ── HERO ── */
+  /* HERO */
   .hero {
     position: relative;
     height: 100vh;
@@ -87,7 +77,6 @@
     overflow: hidden;
     background: var(--char);
   }
-
   .hero-bg {
     position: absolute;
     inset: 0;
@@ -96,8 +85,6 @@
       radial-gradient(ellipse 80% 60% at 80% 60%, #1a0a02 0%, transparent 60%),
       #110803;
   }
-
-  /* fire glow */
   .fire-glow {
     position: absolute;
     width: 400px; height: 400px;
@@ -107,19 +94,12 @@
     filter: blur(40px);
     animation: flicker 3s ease-in-out infinite;
   }
-
   @keyframes flicker {
     0%, 100% { transform: translateX(-50%) scale(1); opacity: .6; }
     33% { transform: translateX(-48%) scale(1.05); opacity: .8; }
     66% { transform: translateX(-52%) scale(.95); opacity: .5; }
   }
-
-  .hero-content {
-    position: relative;
-    text-align: center;
-    color: var(--cream);
-  }
-
+  .hero-content { position: relative; text-align: center; color: var(--cream); }
   .hero-eyebrow {
     font-family: 'DM Mono', monospace;
     font-size: .65rem;
@@ -130,7 +110,6 @@
     opacity: 0;
     animation: fadeUp .8s .2s forwards;
   }
-
   .hero-title {
     font-family: 'Playfair Display', serif;
     font-size: clamp(5rem, 14vw, 13rem);
@@ -140,12 +119,7 @@
     opacity: 0;
     animation: fadeUp 1s .4s forwards;
   }
-
-  .hero-title em {
-    font-style: italic;
-    color: var(--tomato);
-  }
-
+  .hero-title em { font-style: italic; color: var(--tomato); }
   .hero-sub {
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(1.1rem, 2.5vw, 1.6rem);
@@ -156,7 +130,6 @@
     opacity: 0;
     animation: fadeUp .8s .7s forwards;
   }
-
   .hero-cta {
     margin-top: 3rem;
     display: flex;
@@ -165,7 +138,6 @@
     opacity: 0;
     animation: fadeUp .8s 1s forwards;
   }
-
   .btn {
     font-family: 'DM Mono', monospace;
     font-size: .7rem;
@@ -177,20 +149,10 @@
     cursor: pointer;
     border: none;
   }
-
-  .btn-primary {
-    background: var(--tomato);
-    color: var(--cream);
-  }
+  .btn-primary { background: var(--tomato); color: var(--cream); }
   .btn-primary:hover { background: #a93226; }
-
-  .btn-outline {
-    background: transparent;
-    color: var(--cream);
-    border: 1px solid rgba(245,240,232,.4);
-  }
+  .btn-outline { background: transparent; color: var(--cream); border: 1px solid rgba(245,240,232,.4); }
   .btn-outline:hover { border-color: var(--cream); }
-
   .scroll-hint {
     position: absolute;
     bottom: 2.5rem;
@@ -211,18 +173,16 @@
     background: rgba(245,240,232,.3);
     margin: .8rem auto 0;
   }
-
   @keyframes bounce {
     0%, 100% { transform: translateX(-50%) translateY(0); }
     50% { transform: translateX(-50%) translateY(6px); }
   }
-
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(30px); }
     to { opacity: 1; transform: translateY(0); }
   }
 
-  /* ── DIVIDER ── */
+  /* DIVIDER */
   .divider {
     display: flex;
     align-items: center;
@@ -244,7 +204,7 @@
     color: var(--smoke);
   }
 
-  /* ── ABOUT ── */
+  /* ABOUT */
   .about {
     padding: 8rem 3rem;
     max-width: 1200px;
@@ -254,7 +214,6 @@
     gap: 6rem;
     align-items: center;
   }
-
   .about-label {
     font-family: 'DM Mono', monospace;
     font-size: .65rem;
@@ -263,7 +222,6 @@
     color: var(--tomato);
     margin-bottom: 1.5rem;
   }
-
   .about-title {
     font-family: 'Playfair Display', serif;
     font-size: clamp(2.5rem, 5vw, 4rem);
@@ -271,9 +229,7 @@
     line-height: 1.1;
     margin-bottom: 2rem;
   }
-
   .about-title em { font-style: italic; color: var(--tomato); }
-
   .about-text {
     font-size: 1.2rem;
     font-weight: 300;
@@ -281,11 +237,6 @@
     color: var(--char);
     margin-bottom: 1.5rem;
   }
-
-  .about-visual {
-    position: relative;
-  }
-
   .oven-card {
     background: var(--char);
     color: var(--cream);
@@ -293,172 +244,204 @@
     position: relative;
     overflow: hidden;
   }
-
   .oven-card::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: radial-gradient(ellipse at 50% 100%, rgba(192,57,43,.4) 0%, transparent 60%);
+    background: radial-gradient(circle at 80% 80%, rgba(192,57,43,.3) 0%, transparent 60%);
   }
-
   .oven-num {
     font-family: 'Playfair Display', serif;
     font-size: 8rem;
     font-weight: 900;
-    color: var(--tomato);
-    line-height: 1;
-    opacity: .25;
+    color: rgba(192,57,43,.15);
     position: absolute;
-    top: 1rem; right: 1.5rem;
+    top: -1rem;
+    right: 1rem;
+    line-height: 1;
   }
-
   .oven-title {
     font-family: 'Playfair Display', serif;
     font-size: 1.8rem;
-    font-style: italic;
+    font-weight: 700;
     margin-bottom: 1rem;
     position: relative;
   }
-
   .oven-desc {
     font-size: 1rem;
     font-weight: 300;
     line-height: 1.7;
-    opacity: .8;
+    opacity: .7;
     position: relative;
+    margin-bottom: 2rem;
   }
-
   .temp-badge {
-    display: inline-flex;
+    display: flex;
     align-items: baseline;
     gap: .3rem;
-    margin-top: 2rem;
-    padding: .8rem 1.5rem;
-    border: 1px solid rgba(184,150,46,.5);
     position: relative;
   }
-
   .temp-num {
     font-family: 'Playfair Display', serif;
-    font-size: 2.5rem;
+    font-size: 4rem;
+    font-weight: 900;
+    color: var(--tomato);
+    line-height: 1;
+  }
+  .temp-unit {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
     font-weight: 700;
     color: var(--gold);
   }
-
-  .temp-unit {
-    font-family: 'DM Mono', monospace;
-    font-size: .8rem;
-    color: var(--gold);
-    opacity: .7;
-  }
-
   .temp-label {
     font-family: 'DM Mono', monospace;
     font-size: .6rem;
     letter-spacing: .2em;
     text-transform: uppercase;
-    color: var(--smoke);
-    margin-top: .3rem;
+    color: rgba(245,240,232,.5);
     display: block;
+    margin-top: .5rem;
+    position: relative;
   }
 
-  /* ── MENU ── */
+  /* MENU SECTION */
   .menu-section {
-    background: var(--char);
-    color: var(--cream);
-    padding: 8rem 3rem;
+    padding: 5rem 3rem 8rem;
+    max-width: 1300px;
+    margin: 0 auto;
   }
-
-  .section-header {
-    text-align: center;
-    margin-bottom: 5rem;
-  }
-
+  .section-header { margin-bottom: 3rem; }
   .section-label {
     font-family: 'DM Mono', monospace;
-    font-size: .65rem;
-    letter-spacing: .4em;
+    font-size: .6rem;
+    letter-spacing: .35em;
     text-transform: uppercase;
-    color: var(--gold);
-    margin-bottom: 1rem;
+    color: var(--tomato);
+    margin-bottom: .8rem;
+    display: block;
   }
-
   .section-title {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-size: clamp(2rem, 5vw, 3.5rem);
     font-weight: 900;
+    line-height: 1;
   }
+  .section-title em { font-style: italic; color: var(--tomato); }
 
+  /* MENU TABS */
+  .menu-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(26,18,8,.12);
+    padding-bottom: 1rem;
+  }
+  .tab-btn {
+    font-family: 'DM Mono', monospace;
+    font-size: .65rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    padding: .5rem 1.2rem;
+    background: transparent;
+    border: 1px solid rgba(26,18,8,.2);
+    color: var(--smoke);
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .tab-btn:hover { border-color: var(--tomato); color: var(--tomato); }
+  .tab-btn.active { background: var(--tomato); color: var(--cream); border-color: var(--tomato); }
+
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  /* MENU GRID */
   .menu-grid {
-    max-width: 1100px;
-    margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 0;
   }
-
   .menu-item {
-    background: rgba(245,240,232,.04);
-    padding: 2.5rem 2rem;
-    border: 1px solid rgba(245,240,232,.07);
-    transition: background .25s;
-    position: relative;
-    overflow: hidden;
+    padding: 2rem 1.5rem;
+    border-bottom: 1px solid rgba(26,18,8,.08);
+    border-right: 1px solid rgba(26,18,8,.08);
+    transition: background .2s;
   }
-
-  .menu-item::before {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    height: 2px;
-    background: var(--tomato);
-    transform: scaleX(0);
-    transition: transform .3s;
-  }
-
-  .menu-item:hover { background: rgba(245,240,232,.07); }
-  .menu-item:hover::before { transform: scaleX(1); }
-
+  .menu-item:hover { background: rgba(192,57,43,.03); }
   .menu-item-num {
     font-family: 'DM Mono', monospace;
     font-size: .6rem;
     color: var(--tomato);
     letter-spacing: .2em;
-    margin-bottom: 1rem;
+    margin-bottom: .6rem;
+    opacity: .6;
   }
-
   .menu-item-name {
     font-family: 'Playfair Display', serif;
-    font-size: 1.4rem;
+    font-size: 1.3rem;
     font-style: italic;
-    margin-bottom: .8rem;
+    margin-bottom: .5rem;
   }
-
-  .menu-item-desc {
-    font-size: .95rem;
-    font-weight: 300;
-    line-height: 1.6;
-    opacity: .65;
-    margin-bottom: 1.5rem;
-  }
-
   .menu-item-price {
     font-family: 'DM Mono', monospace;
     font-size: .85rem;
     color: var(--gold);
     letter-spacing: .1em;
+    margin-top: .5rem;
+    display: block;
   }
 
-  /* ── HOURS & CONTACTS ── */
+  /* SNACKS / SALADS / PASTA simple list */
+  .menu-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 0;
+  }
+  .menu-list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(26,18,8,.08);
+    border-right: 1px solid rgba(26,18,8,.08);
+    gap: 1rem;
+  }
+  .menu-list-item-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 400;
+  }
+  .menu-list-item-price {
+    font-family: 'DM Mono', monospace;
+    font-size: .8rem;
+    color: var(--gold);
+    white-space: nowrap;
+  }
+
+  /* DRINKS SECTION */
+  .drinks-group { margin-bottom: 2.5rem; }
+  .drinks-group-title {
+    font-family: 'DM Mono', monospace;
+    font-size: .6rem;
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    color: var(--smoke);
+    border-bottom: 1px solid rgba(26,18,8,.12);
+    padding-bottom: .5rem;
+    margin-bottom: 1rem;
+  }
+
+  /* CONTACTS / HOURS / FOOTER */
   .info-section {
     padding: 8rem 3rem;
-    max-width: 1100px;
+    max-width: 1200px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 4rem;
+    grid-template-columns: 1.2fr 1fr 1.3fr;
+    gap: 5rem;
+    align-items: start;
   }
-
   .info-block-label {
     font-family: 'DM Mono', monospace;
     font-size: .6rem;
@@ -468,7 +451,6 @@
     margin-bottom: 1.5rem;
     display: block;
   }
-
   .info-block-title {
     font-family: 'Playfair Display', serif;
     font-size: 1.6rem;
@@ -476,55 +458,113 @@
     margin-bottom: 1.5rem;
     line-height: 1.2;
   }
-
   .info-block p, .info-block address {
     font-style: normal;
-    font-size: 1.1rem;
+    font-size: 1.05rem;
     font-weight: 300;
-    line-height: 1.8;
+    line-height: 1.9;
     color: var(--char);
   }
-
   .info-block a {
     color: var(--ink);
     text-decoration: none;
     border-bottom: 1px solid var(--tomato);
     transition: opacity .2s;
   }
-
   .info-block a:hover { opacity: .7; }
 
+  /* HOURS TABLE */
+  .hours-table { width: 100%; }
   .hours-row {
     display: flex;
     justify-content: space-between;
-    padding: .5rem 0;
-    border-bottom: 1px solid rgba(26,18,8,.1);
+    padding: .55rem 0;
+    border-bottom: 1px solid rgba(26,18,8,.08);
+    font-size: 1rem;
+    font-weight: 300;
+    transition: background .15s;
+  }
+  .hours-row .day { color: var(--smoke); }
+  .hours-row.today .day,
+  .hours-row.today .time {
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .hours-row.today {
+    background: rgba(192,57,43,.05);
+    padding-left: .5rem;
+    padding-right: .5rem;
+    margin: 0 -.5rem;
+    border-left: 2px solid var(--tomato);
+  }
+
+  /* CONTACTS LIST */
+  .contact-branch { margin-bottom: 1.4rem; }
+  .contact-branch-name {
+    font-family: 'DM Mono', monospace;
+    font-size: .6rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--smoke);
+    margin-bottom: .2rem;
+    display: block;
+  }
+  .contact-branch a {
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--tomato);
+  }
+
+  /* SOCIAL */
+  .social-block { margin-top: 2rem; }
+  .social-block-title {
+    font-family: 'DM Mono', monospace;
+    font-size: .6rem;
+    letter-spacing: .35em;
+    text-transform: uppercase;
+    color: var(--smoke);
+    margin-bottom: 1rem;
+    display: block;
+  }
+  .social-links { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    font-family: 'DM Mono', monospace;
+    font-size: .65rem;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-decoration: none;
+    border: 1px solid rgba(26,18,8,.2);
+    padding: .5rem 1rem;
+    transition: all .2s;
+  }
+  .social-link:hover { border-color: var(--tomato); color: var(--tomato); }
+  .social-link svg { width: 14px; height: 14px; fill: currentColor; }
+
+  /* EMAIL ROW */
+  .email-row {
+    margin-top: 1.5rem;
     font-size: 1rem;
     font-weight: 300;
   }
-
-  .hours-row .day { color: var(--smoke); }
-
-  /* ── MAP ── */
-  .map-section {
-    background: var(--ink);
-    padding: 1px 0 0;
+  .email-row a {
+    color: var(--ink);
+    border-bottom: 1px solid var(--gold);
+    text-decoration: none;
+    font-style: italic;
   }
 
-  .map-wrapper {
-    width: 100%;
-    height: 450px;
-    filter: grayscale(.3) contrast(1.1);
-  }
+  /* MAP */
+  .map-section { background: var(--ink); padding: 1px 0 0; }
+  .map-wrapper { width: 100%; height: 450px; filter: grayscale(.3) contrast(1.1); }
+  .map-wrapper iframe { width: 100%; height: 100%; border: none; display: block; }
 
-  .map-wrapper iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-    display: block;
-  }
-
-  /* ── FOOTER ── */
+  /* FOOTER */
   footer {
     background: var(--ink);
     color: rgba(245,240,232,.5);
@@ -533,7 +573,6 @@
     justify-content: space-between;
     align-items: center;
   }
-
   .footer-logo {
     font-family: 'Playfair Display', serif;
     font-size: 1.5rem;
@@ -541,7 +580,6 @@
     font-style: italic;
     color: var(--cream);
   }
-
   .footer-copy {
     font-family: 'DM Mono', monospace;
     font-size: .6rem;
@@ -549,16 +587,20 @@
     text-transform: uppercase;
   }
 
-  /* ── RESPONSIVE ── */
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .about { grid-template-columns: 1fr; gap: 3rem; padding: 5rem 1.5rem; }
+    .info-section { grid-template-columns: 1fr; padding: 5rem 1.5rem; gap: 3rem; }
+  }
   @media (max-width: 768px) {
     nav { padding: 1rem 1.5rem; }
     .nav-links { display: none; }
-    .about { grid-template-columns: 1fr; gap: 3rem; padding: 5rem 1.5rem; }
     .menu-grid { grid-template-columns: 1fr; }
-    .info-section { grid-template-columns: 1fr; padding: 5rem 1.5rem; }
+    .menu-list { grid-template-columns: 1fr; }
     footer { flex-direction: column; gap: 1rem; text-align: center; }
     .hero-cta { flex-direction: column; align-items: center; }
     .menu-section { padding: 5rem 1.5rem; }
+    .menu-tabs { gap: .3rem; }
   }
 </style>
 </head>
@@ -623,76 +665,304 @@
 <!-- MENU -->
 <section class="menu-section" id="menu">
   <div class="section-header">
-    <p class="section-label">Наші фаворити</p>
-    <h2 class="section-title">Піца</h2>
+    <p class="section-label">Наше меню</p>
+    <h2 class="section-title">Napoli<em>87</em></h2>
   </div>
-  <div class="menu-grid">
-    <div class="menu-item">
-      <p class="menu-item-num">01</p>
-      <h3 class="menu-item-name">Маргарита</h3>
-      <p class="menu-item-desc">Томатний соус, сир моцарела, свіжий базилік, оливкова олія. Класика, яка ніколи не підводить.</p>
-      <span class="menu-item-price">від 199 грн</span>
+
+  <!-- TABS -->
+  <div class="menu-tabs">
+    <button class="tab-btn active" data-tab="pizza-big">Піца Велика</button>
+    <button class="tab-btn" data-tab="pizza-small">Піца Маленька</button>
+    <button class="tab-btn" data-tab="calzone-big">Кальцоне Велика</button>
+    <button class="tab-btn" data-tab="calzone-small">Кальцоне Маленька</button>
+    <button class="tab-btn" data-tab="snacks">Снеки</button>
+    <button class="tab-btn" data-tab="salads">Салати</button>
+    <button class="tab-btn" data-tab="pasta">Паста</button>
+    <button class="tab-btn" data-tab="drinks">Напої</button>
+    <button class="tab-btn" data-tab="bar">Бар</button>
+    <button class="tab-btn" data-tab="coffee">Кава</button>
+  </div>
+
+  <!-- PIZZA BIG -->
+  <div class="tab-panel active" id="tab-pizza-big">
+    <div class="menu-grid">
+      <div class="menu-item"><p class="menu-item-num">01</p><h3 class="menu-item-name">Салямі</h3><span class="menu-item-price">540 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">02</p><h3 class="menu-item-name">4 Сири</h3><span class="menu-item-price">560 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">03</p><h3 class="menu-item-name">Маргарита</h3><span class="menu-item-price">420 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">04</p><h3 class="menu-item-name">Гавайська</h3><span class="menu-item-price">550 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">05</p><h3 class="menu-item-name">Вегетаріанська</h3><span class="menu-item-price">470 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">06</p><h3 class="menu-item-name">Сієста</h3><span class="menu-item-price">580 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">07</p><h3 class="menu-item-name">По-Селянськи</h3><span class="menu-item-price">550 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">08</p><h3 class="menu-item-name">Цезаріон</h3><span class="menu-item-price">610 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">09</p><h3 class="menu-item-name">Вітелло</h3><span class="menu-item-price">590 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">10</p><h3 class="menu-item-name">Пепероні</h3><span class="menu-item-price">550 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">11</p><h3 class="menu-item-name">Морська</h3><span class="menu-item-price">630 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">12</p><h3 class="menu-item-name">Тунна</h3><span class="menu-item-price">580 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">13</p><h3 class="menu-item-name">Prosciutto Crudo</h3><span class="menu-item-price">590 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">14</p><h3 class="menu-item-name">Фірмова</h3><span class="menu-item-price">560 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">15</p><h3 class="menu-item-name">Роял Селмон</h3><span class="menu-item-price">610 ₴</span></div>
     </div>
-    <div class="menu-item">
-      <p class="menu-item-num">02</p>
-      <h3 class="menu-item-name">Пепероні</h3>
-      <p class="menu-item-desc">Томатний соус, сир моцарела, салямі пепероні, італійські трави. Просто і бездоганно.</p>
-      <span class="menu-item-price">від 229 грн</span>
+  </div>
+
+  <!-- PIZZA SMALL -->
+  <div class="tab-panel" id="tab-pizza-small">
+    <div class="menu-grid">
+      <div class="menu-item"><p class="menu-item-num">01</p><h3 class="menu-item-name">Гавайська</h3><span class="menu-item-price">450 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">02</p><h3 class="menu-item-name">Салямі</h3><span class="menu-item-price">450 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">03</p><h3 class="menu-item-name">Маргарита</h3><span class="menu-item-price">340 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">04</p><h3 class="menu-item-name">4 Сира</h3><span class="menu-item-price">470 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">05</p><h3 class="menu-item-name">Вегетаріанська</h3><span class="menu-item-price">390 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">06</p><h3 class="menu-item-name">Сієста</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">07</p><h3 class="menu-item-name">По-Селянськи</h3><span class="menu-item-price">450 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">08</p><h3 class="menu-item-name">Цезаріон</h3><span class="menu-item-price">510 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">09</p><h3 class="menu-item-name">Вітелло</h3><span class="menu-item-price">490 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">10</p><h3 class="menu-item-name">Пепероні</h3><span class="menu-item-price">450 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">11</p><h3 class="menu-item-name">Морська</h3><span class="menu-item-price">530 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">12</p><h3 class="menu-item-name">Тунна</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">13</p><h3 class="menu-item-name">Prosciutto Crudo</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">14</p><h3 class="menu-item-name">Фірмова</h3><span class="menu-item-price">450 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">15</p><h3 class="menu-item-name">Роял Селмон</h3><span class="menu-item-price">510 ₴</span></div>
     </div>
-    <div class="menu-item">
-      <p class="menu-item-num">03</p>
-      <h3 class="menu-item-name">По-Селянськи</h3>
-      <p class="menu-item-desc">Вершковий соус, моцарела, бекон, шинка, печериці, часниковий соус. Ситна й соковита.</p>
-      <span class="menu-item-price">від 259 грн</span>
+  </div>
+
+  <!-- CALZONE BIG -->
+  <div class="tab-panel" id="tab-calzone-big">
+    <div class="menu-grid">
+      <div class="menu-item"><p class="menu-item-num">01</p><h3 class="menu-item-name">Гавайська</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">02</p><h3 class="menu-item-name">Салямі</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">03</p><h3 class="menu-item-name">Вулкан</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">04</p><h3 class="menu-item-name">4 Сира</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">05</p><h3 class="menu-item-name">Сієста</h3><span class="menu-item-price">530 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">06</p><h3 class="menu-item-name">По-Селянський</h3><span class="menu-item-price">510 ₴</span></div>
     </div>
-    <div class="menu-item">
-      <p class="menu-item-num">04</p>
-      <h3 class="menu-item-name">Хамон і Блакитний сир</h3>
-      <p class="menu-item-desc">Томатний соус, моцарела, хамон, печериці, блакитний сир «Лазур», пармезан, крем-бальзамік.</p>
-      <span class="menu-item-price">від 299 грн</span>
+  </div>
+
+  <!-- CALZONE SMALL -->
+  <div class="tab-panel" id="tab-calzone-small">
+    <div class="menu-grid">
+      <div class="menu-item"><p class="menu-item-num">01</p><h3 class="menu-item-name">Гавайська</h3><span class="menu-item-price">430 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">02</p><h3 class="menu-item-name">Салямі</h3><span class="menu-item-price">430 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">03</p><h3 class="menu-item-name">Вулкан</h3><span class="menu-item-price">430 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">04</p><h3 class="menu-item-name">4 Сира</h3><span class="menu-item-price">440 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">05</p><h3 class="menu-item-name">Сієста</h3><span class="menu-item-price">480 ₴</span></div>
+      <div class="menu-item"><p class="menu-item-num">06</p><h3 class="menu-item-name">По-Селянський</h3><span class="menu-item-price">430 ₴</span></div>
     </div>
-    <div class="menu-item">
-      <p class="menu-item-num">05</p>
-      <h3 class="menu-item-name">Кватро Формаджі</h3>
-      <p class="menu-item-desc">Вершковий соус, моцарела, пармезан, гауда, блакитний сир «Лазур». Без томату — суто сирне задоволення.</p>
-      <span class="menu-item-price">від 279 грн</span>
+  </div>
+
+  <!-- SNACKS -->
+  <div class="tab-panel" id="tab-snacks">
+    <div class="menu-list">
+      <div class="menu-list-item"><span class="menu-list-item-name">Нагетси</span><span class="menu-list-item-price">120 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Картопля фрі</span><span class="menu-list-item-price">100 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Сирні палички</span><span class="menu-list-item-price">130 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Хот дог</span><span class="menu-list-item-price">80 ₴</span></div>
     </div>
-    <div class="menu-item">
-      <p class="menu-item-num">06</p>
-      <h3 class="menu-item-name">М'ясна</h3>
-      <p class="menu-item-desc">Томатний соус, моцарела, салямі, куряче філе, помідори, болгарський перець, печериці, трави.</p>
-      <span class="menu-item-price">від 269 грн</span>
+  </div>
+
+  <!-- SALADS -->
+  <div class="tab-panel" id="tab-salads">
+    <div class="menu-list">
+      <div class="menu-list-item"><span class="menu-list-item-name">Цезар</span><span class="menu-list-item-price">280 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Тунець</span><span class="menu-list-item-price">320 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Грецький</span><span class="menu-list-item-price">220 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Теплий з телятиною</span><span class="menu-list-item-price">300 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Прошуто груша</span><span class="menu-list-item-price">280 ₴</span></div>
+    </div>
+  </div>
+
+  <!-- PASTA -->
+  <div class="tab-panel" id="tab-pasta">
+    <div class="menu-list">
+      <div class="menu-list-item"><span class="menu-list-item-name">Моріки</span><span class="menu-list-item-price">350 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Карбонара</span><span class="menu-list-item-price">270 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Паста з телятиною</span><span class="menu-list-item-price">330 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Паста сирна «Альфредо»</span><span class="menu-list-item-price">310 ₴</span></div>
+    </div>
+  </div>
+
+  <!-- DRINKS -->
+  <div class="tab-panel" id="tab-drinks">
+    <div class="drinks-group">
+      <p class="drinks-group-title">Соки</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Cappy Tomato 1 л.</span><span class="menu-list-item-price">130 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Cappy Pomegranate 1 л.</span><span class="menu-list-item-price">130 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Cappy Orange 1 л.</span><span class="menu-list-item-price">130 ₴</span></div>
+      </div>
+    </div>
+    <div class="drinks-group">
+      <p class="drinks-group-title">Вода</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Bon Aqua газована</span><span class="menu-list-item-price">40 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Bon Aqua негазована</span><span class="menu-list-item-price">40 ₴</span></div>
+      </div>
+    </div>
+    <div class="drinks-group">
+      <p class="drinks-group-title">Coca-Cola</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Coca-Cola 0,25 л.</span><span class="menu-list-item-price">60 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Coca-Cola 0,5 л.</span><span class="menu-list-item-price">50 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Coca-Cola 0,75 л.</span><span class="menu-list-item-price">65 ₴</span></div>
+      </div>
+    </div>
+    <div class="drinks-group">
+      <p class="drinks-group-title">Солодкі газовані напої</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Sprite 0,5 л.</span><span class="menu-list-item-price">50 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Fanta 0,5 л.</span><span class="menu-list-item-price">50 ₴</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BAR -->
+  <div class="tab-panel" id="tab-bar">
+    <div class="drinks-group">
+      <p class="drinks-group-title">Гарячі коктейлі</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Глінтвейн в асортименті 250 мл</span><span class="menu-list-item-price">90 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Глінтвейн вишневий 250 мл</span><span class="menu-list-item-price">100 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Глінтвейн вишневий 350 мл</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Глінтвейн в асортименті 350 мл</span><span class="menu-list-item-price">110 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Hot Sangria</span><span class="menu-list-item-price">110 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Hot Berri Wine</span><span class="menu-list-item-price">160 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Hot Berry Gin</span><span class="menu-list-item-price">230 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Hot Rum Punch</span><span class="menu-list-item-price">250 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Hot Toddy</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Hot Grog</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Cinnamon Apple Toddy</span><span class="menu-list-item-price">210 ₴</span></div>
+      </div>
+    </div>
+    <div class="drinks-group">
+      <p class="drinks-group-title">Коктейлі</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Aperol Spritz</span><span class="menu-list-item-price">180 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Negroni</span><span class="menu-list-item-price">170 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Whiskey Sour</span><span class="menu-list-item-price">140 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Daiquiri</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Margarita</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Gin Tonic</span><span class="menu-list-item-price">110 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Rum / Cola</span><span class="menu-list-item-price">110 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Paloma</span><span class="menu-list-item-price">110 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Old Fashioned</span><span class="menu-list-item-price">200 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Espresso Martini</span><span class="menu-list-item-price">80 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Pornstar Martini</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Hugo Spritz</span><span class="menu-list-item-price">100 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">French 75</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Mai Tai</span><span class="menu-list-item-price">140 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Cosmopolitan</span><span class="menu-list-item-price">120 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Amaretto Sour</span><span class="menu-list-item-price">80 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Bellini</span><span class="menu-list-item-price">150 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Spritz White</span><span class="menu-list-item-price">90 ₴</span></div>
+      </div>
+    </div>
+    <div class="drinks-group">
+      <p class="drinks-group-title">Безалкогольні коктейлі</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Апельсиновий блюз</span><span class="menu-list-item-price">70 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Лавандове поле</span><span class="menu-list-item-price">80 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Мохіто</span><span class="menu-list-item-price">80 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Свіжість</span><span class="menu-list-item-price">80 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Тропічний рай</span><span class="menu-list-item-price">70 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Цитрусовий бум</span><span class="menu-list-item-price">80 ₴</span></div>
+      </div>
+    </div>
+    <div class="drinks-group">
+      <p class="drinks-group-title">Вино Грузія</p>
+      <div class="menu-list">
+        <div class="menu-list-item"><span class="menu-list-item-name">Сухе біле</span><span class="menu-list-item-price">50 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Напівсолодке біле</span><span class="menu-list-item-price">50 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Напівсолодке червоне</span><span class="menu-list-item-price">50 ₴</span></div>
+        <div class="menu-list-item"><span class="menu-list-item-name">Сухе червоне</span><span class="menu-list-item-price">50 ₴</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COFFEE -->
+  <div class="tab-panel" id="tab-coffee">
+    <div class="menu-list">
+      <div class="menu-list-item"><span class="menu-list-item-name">Американо</span><span class="menu-list-item-price">40 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Американо з молоком</span><span class="menu-list-item-price">50 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Гарячий шоколад</span><span class="menu-list-item-price">100 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Допіо</span><span class="menu-list-item-price">50 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Еспресо</span><span class="menu-list-item-price">40 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Какао</span><span class="menu-list-item-price">80 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Капучіно більше</span><span class="menu-list-item-price">80 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Капучіно менше</span><span class="menu-list-item-price">60 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Лате менше</span><span class="menu-list-item-price">60 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Лате більше</span><span class="menu-list-item-price">80 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Оранж</span><span class="menu-list-item-price">90 ₴</span></div>
+      <div class="menu-list-item"><span class="menu-list-item-name">Флет вайт</span><span class="menu-list-item-price">60 ₴</span></div>
     </div>
   </div>
 </section>
 
+<div class="divider"><span>Контакти</span></div>
+
 <!-- CONTACTS -->
 <section id="contacts">
   <div class="info-section">
+
+    <!-- HOURS -->
+    <div class="info-block">
+      <span class="info-block-label">Графік роботи</span>
+      <h3 class="info-block-title">Робочий час</h3>
+      <div class="hours-table" id="hours-table">
+        <div class="hours-row" data-day="1"><span class="day">Понеділок</span><span class="time">11:00 — 21:30</span></div>
+        <div class="hours-row" data-day="2"><span class="day">Вівторок</span><span class="time">11:00 — 21:30</span></div>
+        <div class="hours-row" data-day="3"><span class="day">Середа</span><span class="time">11:00 — 21:30</span></div>
+        <div class="hours-row" data-day="4"><span class="day">Четвер</span><span class="time">11:00 — 21:30</span></div>
+        <div class="hours-row" data-day="5"><span class="day">П'ятниця</span><span class="time">11:00 — 21:30</span></div>
+        <div class="hours-row" data-day="6"><span class="day">Субота</span><span class="time">11:00 — 21:30</span></div>
+        <div class="hours-row" data-day="0"><span class="day">Неділя</span><span class="time">11:00 — 21:30</span></div>
+      </div>
+    </div>
+
+    <!-- PHONES -->
+    <div class="info-block">
+      <span class="info-block-label">Телефони</span>
+      <h3 class="info-block-title">Зателефонуйте нам</h3>
+      <div class="contact-branch">
+        <span class="contact-branch-name">Центр</span>
+        <a href="tel:+380777888787" class="contact-branch a">+38 077 788 8787</a>
+      </div>
+      <div class="contact-branch">
+        <span class="contact-branch-name">Озерна</span>
+        <a href="tel:+380987818787" class="contact-branch a">+38 098 781 8787</a>
+      </div>
+      <div class="contact-branch">
+        <span class="contact-branch-name">Лезнево</span>
+        <a href="tel:+380934356456" class="contact-branch a">+38 093 435 6456</a>
+      </div>
+      <div class="contact-branch">
+        <span class="contact-branch-name">Лезнево</span>
+        <a href="tel:+380974139865" class="contact-branch a">+38 097 413 9865</a>
+      </div>
+      <div class="email-row">
+        <a href="mailto:napolipizzakhm@gmail.com">napolipizzakhm@gmail.com</a>
+      </div>
+    </div>
+
+    <!-- ADDRESS + SOCIAL -->
     <div class="info-block">
       <span class="info-block-label">Адреса</span>
       <h3 class="info-block-title">Як нас знайти</h3>
       <address>
         вул. Староміська, 1<br>
-        Хмельницький, 29000<br><br>
+        Хмельницький, Хмельницька обл., 29000<br><br>
         <a href="https://maps.app.goo.gl/FkwTEYMF7Yr8hnsc9" target="_blank">Відкрити у Google Maps →</a>
       </address>
-    </div>
-    <div class="info-block">
-      <span class="info-block-label">Години роботи</span>
-      <h3 class="info-block-title">Ми відкриті</h3>
-      <div>
-        <div class="hours-row"><span class="day">Щодня</span><span>11:00 — 22:00</span></div>
+
+      <div class="social-block">
+        <span class="social-block-title">Ми в соцмережах</span>
+        <div class="social-links">
+          <a class="social-link" href="https://www.instagram.com/pizzanapoli.khm" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+        </div>
       </div>
     </div>
-    <div class="info-block">
-      <span class="info-block-label">Контакти</span>
-      <h3 class="info-block-title">Зателефонуйте нам</h3>
-      <p>
-        <a href="tel:+380777888787">+38 (077) 788 87 87</a><br><br>
-        Бронювання столиків та доставка — телефоном або за адресою.
-      </p>
-    </div>
+
   </div>
 </section>
 
@@ -712,8 +982,28 @@
 <!-- FOOTER -->
 <footer>
   <span class="footer-logo">Napoli87</span>
-  <span class="footer-copy">© 2024 Napoli87 · Хмельницький · Піца на дровах</span>
+  <span class="footer-copy">© 2025 Napoli87 · Хмельницький · Піца на дровах</span>
 </footer>
 
+<script>
+  // Tab switching
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  // Highlight today's working hours
+  // JS getDay(): 0=Sunday, 1=Monday, ..., 6=Saturday
+  const today = new Date().getDay();
+  document.querySelectorAll('.hours-row').forEach(row => {
+    if (parseInt(row.dataset.day) === today) {
+      row.classList.add('today');
+    }
+  });
+</script>
 </body>
 </html>
